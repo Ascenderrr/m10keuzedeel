@@ -603,7 +603,9 @@ Blocked work gets a `blocked` label and a comment; there is no permanent “Bloc
 
 ### 9.2 Labels and card template
 
-Labels: `setup`, `feature`, `a11y`, `content`, `testing`, `blocked`. Priority is expressed by the order of the Product Backlog, not by colour.
+Labels: the Trello MCP in this workspace does not expose label creation, so the initial board uses title prefixes (`[Setup]`, `[Feature]`, `[A11y]`, `[Content]`, `[Testing]`, `[Blocked]`). Add the six labels in the Trello UI if desired; priority is expressed by backlog order, not colour.
+
+A `[Reference] Board guide` card at the top of the Product Backlog holds the goal, links, cadence, and Definition of Done because the MCP cannot update the board description.
 
 Every card uses:
 
@@ -655,6 +657,8 @@ Acceptance criteria are observable and testable. Accessibility checks are explic
 | S1-09 | Verification | Lighthouse, axe, cross-browser smoke, 320px/zoom checks |
 | S1-10 | Deployment readiness | Production-like local verification, deploy instructions, host checklist; no public publish |
 | S1-11 | Review and retrospective | Demo, backlog update, docs |
+
+Board note: the Sprint Backlog is ordered by dependency — foundation, tokens, data, shell, homepage, services, audit, SEO, verification, deployment readiness, review — not by the numeric card ID.
 
 Sprint 2 provisional: news feed/detail, report form, saved reports, accessibility statement, privacy note, automated axe/Playwright if useful. Sprint 3 provisional: quality/polish, full cross-browser and screen-reader audit, Lighthouse 95–100 verification, documentation and handover.
 
