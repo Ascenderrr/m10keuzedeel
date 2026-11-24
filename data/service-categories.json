@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "identiteit-en-reizen",
+      "label": "Identiteit en reizen",
+      "order": 1
+    },
+    {
+      "id": "parkeren-en-vervoer",
+      "label": "Parkeren en vervoer",
+      "order": 2
+    },
+    {
+      "id": "afval-en-schoon",
+      "label": "Afval en schoon",
+      "order": 3
+    },
+    {
+      "id": "wonen-en-verbouwen",
+      "label": "Wonen en verbouwen",
+      "order": 4
+    },
+    {
+      "id": "zorg-en-ondersteuning",
+      "label": "Zorg en ondersteuning",
+      "order": 5
+    }
+  ]
+}

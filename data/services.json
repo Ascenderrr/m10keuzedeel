@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "paspoort-aanvragen",
+      "slug": "paspoort-aanvragen",
+      "title": "Paspoort aanvragen",
+      "summary": "Maak een afspraak bij een stadsloket en vraag een nieuw paspoort aan.",
+      "categoryId": "identiteit-en-reizen",
+      "tags": ["paspoort", "reisdocument", "afspraak"],
+      "featured": true,
+      "homeOrder": 1,
+      "icon": "passport",
+      "cost": "€ 83,85",
+      "leadTime": "5 werkdagen",
+      "lastUpdated": "2026-11-01",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Een paspoort vraagt u persoonlijk aan bij een stadsloket. Maak vooraf een afspraak. Kinderen onder de 18 jaar moeten mee met een ouder of voogd."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat u meeneemt"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Een geldig identiteitsbewijs",
+            "Een recente pasfoto die voldoet aan de eisen",
+            "Het oude paspoort of een bewijs van vermissing"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Zo werkt het"
+        },
+        {
+          "type": "paragraph",
+          "text": "U ontvangt het paspoort na ongeveer vijf werkdagen. Bij het ophalen moet u het paspoort persoonlijk in ontvangst nemen."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Deze website is een schoolproject. U kunt hier geen echte afspraak maken of een paspoort aanvragen."
+        }
+      ]
+    },
+    {
+      "id": "rijbewijs-aanvragen",
+      "slug": "rijbewijs-aanvragen",
+      "title": "Rijbewijs aanvragen of verlengen",
+      "summary": "Vraag een nieuw rijbewijs aan of verleng uw huidige rijbewijs bij het stadsloket.",
+      "categoryId": "parkeren-en-vervoer",
+      "tags": ["rijbewijs", "verlengen", "stadsloket"],
+      "featured": false,
+      "homeOrder": 0,
+      "icon": "car",
+      "cost": "€ 41,55",
+      "leadTime": "10 werkdagen",
+      "lastUpdated": "2026-11-04",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Een rijbewijs vraagt u persoonlijk aan bij een stadsloket. Maak vooraf een afspraak en neem alle benodigde documenten mee."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat u meeneemt"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Een geldig identiteitsbewijs",
+            "Een recente pasfoto",
+            "Uw huidige rijbewijs bij een verlenging"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Gezondheidsverklaring"
+        },
+        {
+          "type": "paragraph",
+          "text": "Voor sommige rijbewijzen heeft u een gezondheidsverklaring nodig. Die vraagt u aan via het CBR. Zonder verklaring kan de gemeente het rijbewijs niet afgeven."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Deze website is een schoolproject. Er wordt geen echt rijbewijs aangevraagd."
+        }
+      ]
+    },
+    {
+      "id": "parkeervergunning-aanvragen",
+      "slug": "parkeervergunning-aanvragen",
+      "title": "Parkeervergunning aanvragen",
+      "summary": "Vraag een vergunning aan om in uw buurt te parkeren.",
+      "categoryId": "parkeren-en-vervoer",
+      "tags": ["parkeren", "vergunning", "buurt"],
+      "featured": true,
+      "homeOrder": 2,
+      "icon": "car",
+      "cost": "Vanaf € 24,50 per maand",
+      "leadTime": "Direct online",
+      "lastUpdated": "2026-11-08",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Met een parkeervergunning mag u in een aangewezen gebied op straat parkeren. De prijs hangt af van het gebied en de duur van de vergunning."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Voor wie"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bewoners met een auto op hun adres",
+            "Bedrijven in een vergunninggebied",
+            "Zorgverleners die in de buurt werken"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat u nodig heeft"
+        },
+        {
+          "type": "list",
+          "items": [
+            "DigiD",
+            "Het kenteken van de auto",
+            "Een bewijs van uw adres"
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Let op",
+          "text": "U kunt pas een vergunning aanvragen als u op het adres staat ingeschreven. Controleer eerst of uw buurt een vergunninggebied is."
+        }
+      ]
+    },
+    {
+      "id": "grofvuil-laten-ophalen",
+      "slug": "grofvuil-laten-ophalen",
+      "title": "Grofvuil laten ophalen",
+      "summary": "Maak een afspraak om groot huishoudelijk afval op te laten halen.",
+      "categoryId": "afval-en-schoon",
+      "tags": ["afval", "grofvuil", "ophalen"],
+      "featured": true,
+      "homeOrder": 3,
+      "icon": "trash",
+      "cost": "Gratis",
+      "leadTime": "Binnen 5 werkdagen",
+      "lastUpdated": "2026-11-10",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Grofvuil is groot huishoudelijk afval dat niet in de gewone afvalcontainer past. Maak een afspraak en zet het afval op de afgesproken dag buiten."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat hoort bij grofvuil"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Meubels",
+            "Grote huishoudelijke apparaten",
+            "Tuinafval in kleine hoeveelheden"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Zo maakt u een afspraak"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zet het afval pas op de afgesproken dag buiten. Zet het niet op de stoep als dat overlast veroorzaakt voor voetgangers of buren."
+        },
+        {
+          "type": "callout",
+          "title": "Let op",
+          "text": "Bouwafval, chemisch afval en autobanden horen niet bij het grofvuil. Lever die apart in."
+        }
+      ]
+    },
+    {
+      "id": "verhuizing-doorgeven",
+      "slug": "verhuizing-doorgeven",
+      "title": "Verhuizing doorgeven",
+      "summary": "Geef uw nieuwe adres door aan de gemeente.",
+      "categoryId": "identiteit-en-reizen",
+      "tags": ["verhuizen", "adres", "inschrijving"],
+      "featured": true,
+      "homeOrder": 4,
+      "icon": "home",
+      "cost": "Gratis",
+      "leadTime": "Direct online",
+      "lastUpdated": "2026-11-12",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Geeft u een verhuizing door? Dan past de gemeente uw adres aan in de basisregistratie personen (BRP)."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat u nodig heeft"
+        },
+        {
+          "type": "list",
+          "items": [
+            "DigiD",
+            "Het adres van uw nieuwe woning",
+            "De datum van de verhuizing"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Let op"
+        },
+        {
+          "type": "paragraph",
+          "text": "Geef de verhuizing door uiterlijk vijf dagen na de verhuisdatum. Verhuist u binnen Amsterdam? Dan moeten alle bewoners op het oude adres de verhuizing doorgeven."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Deze website is een schoolproject. Uw adres wordt niet echt gewijzigd."
+        }
+      ]
+    },
+    {
+      "id": "uittreksel-brp",
+      "slug": "uittreksel-brp",
+      "title": "Uittreksel bevolkingsregister aanvragen",
+      "summary": "Vraag een bewijs van inschrijving of een uittreksel uit de BRP aan.",
+      "categoryId": "identiteit-en-reizen",
+      "tags": ["uittreksel", "brp", "bewijs"],
+      "featured": false,
+      "homeOrder": 0,
+      "icon": "document",
+      "cost": "€ 15,70",
+      "leadTime": "Direct online",
+      "lastUpdated": "2026-11-06",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Een uittreksel uit de basisregistratie personen (BRP) bewijst dat u op een adres staat ingeschreven. Sommige organisaties vragen om een recent uittreksel."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wanneer heeft u een uittreksel nodig?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Voor een sollicitatie of vrijwilligerswerk",
+            "Voor een opleiding",
+            "Voor een andere overheidsinstantie"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Controleer van tevoren hoe oud het uittreksel mag zijn. Vaak geldt een termijn van drie maanden."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Deze website is een schoolproject. Er wordt geen echt uittreksel gemaakt."
+        }
+      ]
+    },
+    {
+      "id": "kapvergunning-aanvragen",
+      "slug": "kapvergunning-aanvragen",
+      "title": "Kapvergunning aanvragen",
+      "summary": "Vraag toestemming om een boom op uw eigen terrein te kappen.",
+      "categoryId": "wonen-en-verbouwen",
+      "tags": ["boom", "kappen", "vergunning", "groen"],
+      "featured": false,
+      "homeOrder": 0,
+      "icon": "tree",
+      "cost": "Kosten afhankelijk van de boom",
+      "leadTime": "8 weken",
+      "lastUpdated": "2026-11-14",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Wilt u een boom kappen? Soms heeft u een omgevingsvergunning nodig. Dat hangt af van de locatie, de dikte van de stam en de waarde van de boom voor de buurt."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat u meeneemt"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Een situatietekening met de plek van de boom",
+            "Foto's van de boom",
+            "Een omschrijving van de reden"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Controleer eerst"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kijk in de bomenverordening of de boom vergunningvrij mag worden gekapt. Twijfelt u? Vraag dan eerst advies voordat u gaat kappen."
+        },
+        {
+          "type": "callout",
+          "title": "Let op",
+          "text": "Het kappen van een beschermde boom zonder vergunning is niet toegestaan."
+        }
+      ]
+    },
+    {
+      "id": "hulp-bij-het-huishouden",
+      "slug": "hulp-bij-het-huishouden",
+      "title": "Hulp bij het huishouden aanvragen",
+      "summary": "Vraag ondersteuning aan als huishoudelijk werk tijdelijk niet lukt.",
+      "categoryId": "zorg-en-ondersteuning",
+      "tags": ["zorg", "huishouden", "ondersteuning"],
+      "featured": false,
+      "homeOrder": 0,
+      "icon": "care",
+      "cost": "Eigen bijdrage",
+      "leadTime": "Binnen 2 weken",
+      "lastUpdated": "2026-11-15",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Lukt het tijdelijk niet om het huishouden zelf te doen? De gemeente kan onderzoeken welke ondersteuning passend is."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat u nodig heeft"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Een geldig identiteitsbewijs",
+            "Informatie over uw inkomen en woonsituatie",
+            "Een overzicht van wat u zelf nog kunt doen"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Eerst een gesprek"
+        },
+        {
+          "type": "paragraph",
+          "text": "Een medewerker bespreekt met u wat u nodig heeft en welke oplossing daarbij past. Soms is een tijdelijke oplossing genoeg."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Deze website is een schoolproject. Er wordt geen echte aanvraag in behandeling genomen."
+        }
+      ]
+    },
+    {
+      "id": "afspraak-stadsloket",
+      "slug": "afspraak-stadsloket",
+      "title": "Afspraak maken bij het stadsloket",
+      "summary": "Maak een afspraak voor een bezoek aan het stadsloket.",
+      "categoryId": "identiteit-en-reizen",
+      "tags": ["afspraak", "stadsloket", "balie"],
+      "featured": false,
+      "homeOrder": 0,
+      "icon": "calendar",
+      "cost": "Gratis",
+      "leadTime": "Direct online",
+      "lastUpdated": "2026-11-16",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Voor veel zaken moet u langskomen bij een stadsloket. Maak vooraf een afspraak, zodat u niet onnodig hoeft te wachten."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Waarvoor kunt u langskomen?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Paspoort of identiteitskaart",
+            "Rijbewijs",
+            "Uittreksel of verklaring"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Neem mee"
+        },
+        {
+          "type": "paragraph",
+          "text": "Neem alle documenten mee die bij uw afspraak horen. Zonder de juiste documenten kan de medewerker uw aanvraag niet afronden."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Deze demo heeft geen echt afspraaksysteem. Gebruik de officiële website van de gemeente voor een echte afspraak."
+        }
+      ]
+    }
+  ]
+}
