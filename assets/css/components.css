@@ -436,7 +436,7 @@
     margin-block-end: var(--space-2);
   }
 
-  dialog {
+  dialog:not(.site-nav) {
     max-width: min(32rem, calc(100vw - 2rem));
     padding: var(--space-6);
     border: 0;
@@ -446,7 +446,7 @@
     box-shadow: var(--shadow-md);
   }
 
-  dialog::backdrop {
+  dialog:not(.site-nav)::backdrop {
     background: rgb(26 26 26 / 55%);
   }
 

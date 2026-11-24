@@ -1,0 +1,105 @@
+@layer pages {
+  .directory-note {
+    max-width: 46rem;
+    margin-block-start: var(--space-8);
+    padding-block-start: var(--space-4);
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+  }
+
+  .overview-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .vacancy-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2) var(--space-4);
+    margin-block-start: auto;
+    padding-block-start: var(--space-2);
+  }
+
+  .vacancy-meta dt {
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+
+  .vacancy-meta dd {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .contact-grid {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .contact-card {
+    height: 100%;
+  }
+
+  .contact-card h2 {
+    font-size: var(--text-lg);
+  }
+
+  .contact-card p {
+    color: var(--color-text-muted);
+  }
+
+  .contact-card .card__link {
+    margin-block-start: auto;
+  }
+
+  .faq {
+    display: grid;
+    gap: var(--space-3);
+    max-width: var(--measure);
+    margin-block-start: var(--space-6);
+  }
+
+  .faq-title {
+    margin-block-start: var(--space-12);
+    font-size: var(--text-xl);
+  }
+
+  .faq details {
+    padding: var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-bg);
+  }
+
+  .faq summary {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .faq summary:hover {
+    color: var(--color-brand-strong);
+  }
+
+  .faq details > p {
+    margin-block-start: var(--space-3);
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 48em) {
+    .overview-grid,
+    .contact-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 64em) {
+    .overview-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+}

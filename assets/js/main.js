@@ -6,7 +6,9 @@ const pageModules = {
   'service-detail': () => import('./pages/service-detail.js'),
   news: () => import('./pages/news.js'),
   'news-detail': () => import('./pages/news-detail.js'),
-  report: () => import('./pages/report.js')
+  report: () => import('./pages/report.js'),
+  projects: () => import('./pages/projects.js'),
+  jobs: () => import('./pages/jobs.js')
 };
 
 const navByPage = {
@@ -16,6 +18,8 @@ const navByPage = {
   news: 'news',
   'news-detail': 'news',
   report: 'report',
+  projects: 'projects',
+  contact: 'contact',
   accessibility: 'accessibility'
 };
 

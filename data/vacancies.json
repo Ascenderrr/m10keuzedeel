@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "medewerker-stadsloket",
+      "title": "Medewerker stadsloket",
+      "summary": "Je helpt inwoners aan de balie met paspoorten, rijbewijzen en uittreksels.",
+      "hours": "36 uur per week",
+      "salary": "Schaal 8",
+      "closesAt": "2026-12-15",
+      "location": "Stadsloket Centrum"
+    },
+    {
+      "id": "data-analist",
+      "title": "Data-analist openbare ruimte",
+      "summary": "Je analyseert meldingen en meetgegevens om onderhoud in de stad beter te plannen.",
+      "hours": "32–36 uur per week",
+      "salary": "Schaal 10",
+      "closesAt": "2026-12-08",
+      "location": "Werken op afstand en in de stad"
+    },
+    {
+      "id": "communicatieadviseur",
+      "title": "Communicatieadviseur digitale dienstverlening",
+      "summary": "Je maakt ingewikkelde regelingen begrijpelijk voor inwoners en ondernemers.",
+      "hours": "36 uur per week",
+      "salary": "Schaal 9",
+      "closesAt": "2026-12-20",
+      "location": "Stadhuis"
+    }
+  ]
+}
