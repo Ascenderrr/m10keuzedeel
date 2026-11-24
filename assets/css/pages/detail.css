@@ -1,0 +1,41 @@
+@layer pages {
+  .detail-header {
+    padding-block-start: var(--space-2);
+  }
+
+  .detail-body h3 {
+    margin-block-start: var(--space-6);
+    font-size: var(--text-lg);
+  }
+
+  .detail-body h4 {
+    margin-block-start: var(--space-6);
+  }
+
+  .detail-aside .button {
+    width: 100%;
+  }
+
+  .detail-aside__heading {
+    margin-block-end: var(--space-1);
+    font-size: var(--text-base);
+  }
+
+  .not-found {
+    max-width: var(--measure);
+    padding-block: var(--space-12);
+  }
+
+  .not-found__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-block-start: var(--space-6);
+  }
+
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+}
