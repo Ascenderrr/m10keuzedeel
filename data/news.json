@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "nieuws-brug-jordaan",
+      "slug": "brug-jordaan-vernieuwd",
+      "title": "Brug over de Egelantiersgracht krijgt nieuwe deklaag",
+      "excerpt": "De gemeente vervangt het wegdek van de brug. Voetgangers kunnen er in de eerste week langzaam langs.",
+      "type": "werkzaamheden",
+      "stadsdeel": "Centrum",
+      "publishedAt": "2026-11-20",
+      "tags": ["jordaan", "wegwerkzaamheden"],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "De brug over de Egelantiersgracht krijgt een nieuwe deklaag. De werkzaamheden duren ongeveer drie weken en zijn nodig omdat het wegdek op sommige plekken oneffen is geworden."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat merkt u ervan?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "De brug blijft open voor voetgangers en fietsers.",
+            "Auto's kunnen tijdelijk niet over de brug.",
+            "Op werkdagen tussen 7.00 en 17.00 uur is er geluidsoverlast."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "De omleiding staat met borden aangegeven. Houd rekening met extra reistijd als u met de auto in de buurt moet zijn."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Dit bericht is voorbeeldinhoud voor een schoolproject. Het beschrijft geen echte werkzaamheden."
+        }
+      ]
+    },
+    {
+      "id": "nieuws-bomen-jordaan",
+      "slug": "extra-bomen-jordaan",
+      "title": "Twintig extra bomen geplant in de Jordaan",
+      "excerpt": "Op verschillende plekken in de buurt zijn jonge bomen geplant. Bewoners hielpen mee met water geven.",
+      "type": "nieuws",
+      "stadsdeel": "Centrum",
+      "publishedAt": "2026-11-18",
+      "tags": ["jordaan", "groen"],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "In de Jordaan zijn twintig jonge bomen geplant. De bomen zorgen voor schaduw en maken de straat groener. Bewoners konden tijdens een plantdag helpen."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Waar staan de bomen?"
+        },
+        {
+          "type": "paragraph",
+          "text": "De nieuwe bomen staan verspreid over rustige straten waar genoeg ruimte is voor wortels en kruinen. Bij elke boom staat een paaltje om te voorkomen dat hij wordt beschadigd."
+        },
+        {
+          "type": "paragraph",
+          "text": "De komende twee jaar controleert de gemeente of de bomen goed groeien. Bewoners kunnen een melding maken als een boom beschadigd is."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Dit bericht is voorbeeldinhoud. Er zijn geen echte bomen geplant door deze website."
+        }
+      ]
+    },
+    {
+      "id": "besluit-parkeergebied",
+      "slug": "besluit-parkeergebied-centrum",
+      "title": "Besluit over uitbreiding parkeergebied vastgesteld",
+      "excerpt": "De gemeente breidt een parkeergebied in het centrum uit. Bewoners kunnen reageren via de officiële procedure.",
+      "type": "besluit",
+      "stadsdeel": "Centrum",
+      "publishedAt": "2026-11-15",
+      "updatedAt": "2026-11-17",
+      "tags": ["besluiten", "verkeer"],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Het college heeft besloten om een parkeergebied in het centrum uit te breiden. Het besluit gaat in op 1 januari 2027 en geldt voor een aantal straten rondom de binnenstad."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Waarom dit besluit?"
+        },
+        {
+          "type": "paragraph",
+          "text": "De gemeente wil de parkeerdruk in drukke straten verlagen en ruimte maken voor voetgangers, fietsers en groen. Bewoners met een vergunning behouden hun rechten binnen het nieuwe gebied."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Bekijk het besluit"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Het volledige besluit staat in de officiële bekendmaking.",
+            "Belanghebbenden kunnen binnen zes weken bezwaar maken.",
+            "Vragen over de uitvoering gaan via het officiële contactkanaal."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Dit is een voorbeeldbesluit voor een schoolproject. Het is geen officieel gemeentelijk besluit."
+        }
+      ]
+    },
+    {
+      "id": "nieuws-buurtbudget",
+      "slug": "buurtbudget-nieuw-west",
+      "title": "Bewoners beslissen mee over buurtbudget",
+      "excerpt": "In Nieuw-West kunnen bewoners ideeën indienen voor hun buurt. Een deel van het budget wordt door hen zelf verdeeld.",
+      "type": "nieuws",
+      "stadsdeel": "Nieuw-West",
+      "publishedAt": "2026-11-12",
+      "tags": ["participatie"],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Bewoners van Nieuw-West kunnen meedenken over de besteding van een buurtbudget. Het gaat om kleinschalige plannen die de buurt leefbaarder maken, zoals een ontmoetingsplek of extra groen."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Hoe werkt het?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bewoners dienen een idee in met een korte omschrijving.",
+            "Een onafhankelijke commissie beoordeelt de plannen.",
+            "Tijdens een bijeenkomst brengen bewoners hun stem uit."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ideeën moeten binnen het budget passen en mogen niet in strijd zijn met bestaande plannen. De gemeente helpt bij het uitwerken van de beste voorstellen."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Deze pagina is een voorbeeld. Er loopt geen echte inspraakprocedure via deze demo."
+        }
+      ]
+    },
+    {
+      "id": "nieuws-hoofdweg",
+      "slug": "werkzaamheden-hoofdweg",
+      "title": "Hoofdweg krijgt nieuwe fietsstrook",
+      "excerpt": "De fietsstrook wordt veiliger ingericht. Tijdens de werkzaamheden geldt een tijdelijke omleiding.",
+      "type": "werkzaamheden",
+      "stadsdeel": "West",
+      "publishedAt": "2026-11-08",
+      "tags": ["wegwerkzaamheden", "verkeer"],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "De Hoofdweg krijgt een nieuwe fietsstrook met een duidelijkere scheiding van het autoverkeer. De werkzaamheden beginnen volgende maand en duren naar verwachting zes weken."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Tijdelijke omleiding"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fietsers worden tijdens de werkzaamheden omgeleid via een parallelle route. De omleiding is met borden aangegeven. Houd rekening met een langere reistijd."
+        },
+        {
+          "type": "list",
+          "items": [
+            "De stoep blijft bereikbaar voor voetgangers.",
+            "Buslijnen kunnen tijdelijk een andere halte gebruiken.",
+            "Winkels blijven open tijdens de werkzaamheden."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Dit bericht is voorbeeldinhoud en beschrijft geen echte werkzaamheden."
+        }
+      ]
+    },
+    {
+      "id": "besluit-groenstructuur",
+      "slug": "besluit-groenstructuur-zuid",
+      "title": "Besluit over groenstructuur in Zuid vastgesteld",
+      "excerpt": "De gemeente legt vast waar groen de komende jaren wordt beschermd en uitgebreid.",
+      "type": "besluit",
+      "stadsdeel": "Zuid",
+      "publishedAt": "2026-11-04",
+      "tags": ["besluiten", "groen"],
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Het college heeft de groenstructuur voor Zuid vastgesteld. Daarin staat welke groene plekken worden beschermd en waar nieuwe beplanting komt."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wat verandert er?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Belangrijke groenstroken krijgen extra bescherming.",
+            "Bij nieuwe bouwplannen moet groen worden gecompenseerd.",
+            "Bewoners worden betrokken bij de inrichting van nieuwe plekken."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "De gemeente controleert jaarlijks of de afspraken worden nageleefd. Het besluit is openbaar en in te zien via de officiële bekendmakingen."
+        },
+        {
+          "type": "callout",
+          "title": "Demo",
+          "text": "Dit besluit is voorbeeldinhoud voor een schoolproject en geen officieel gemeentelijk besluit."
+        }
+      ]
+    }
+  ]
+}

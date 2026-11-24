@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    { "id": "jordaan", "label": "Jordaan", "order": 1 },
+    { "id": "wegwerkzaamheden", "label": "Wegwerkzaamheden", "order": 2 },
+    { "id": "verkeer", "label": "Verkeer", "order": 3 },
+    { "id": "groen", "label": "Groen", "order": 4 },
+    { "id": "participatie", "label": "Participatie", "order": 5 },
+    { "id": "besluiten", "label": "Besluiten", "order": 6 }
+  ]
+}
