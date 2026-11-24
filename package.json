@@ -1,0 +1,13 @@
+{
+  "name": "gemeente-amsterdam-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "sync:layout": "node scripts/sync-layout.mjs",
+    "check:layout": "node scripts/check-layout.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "check:html": "node scripts/check-html.mjs"
+  }
+}
