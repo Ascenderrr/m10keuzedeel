@@ -1,0 +1,127 @@
+@layer pages {
+  .report-layout {
+    display: grid;
+    gap: var(--space-8);
+    align-items: start;
+  }
+
+  .report-main,
+  .report-aside {
+    min-width: 0;
+  }
+
+  .report-main h2,
+  .report-aside h2 {
+    margin-block-end: var(--space-4);
+    font-size: var(--text-xl);
+  }
+
+  .report-main .callout {
+    margin-block-end: var(--space-6);
+  }
+
+  .report-form {
+    display: grid;
+    gap: var(--space-6);
+    margin-block-start: var(--space-6);
+  }
+
+  .report-form .alert {
+    margin-block-end: var(--space-2);
+  }
+
+  .report-form > .button {
+    justify-self: start;
+  }
+
+  .report-aside {
+    padding: var(--space-6);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+  }
+
+  .report-aside .empty-state {
+    background: var(--color-bg);
+  }
+
+  .saved-report {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+  }
+
+  .saved-report + .saved-report {
+    margin-block-start: var(--space-3);
+  }
+
+  .saved-report__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+  }
+
+  .saved-report__title {
+    font-size: var(--text-base);
+  }
+
+  .saved-report__meta {
+    color: var(--color-text-muted);
+    font-size: var(--text-sm);
+  }
+
+  .saved-report__location {
+    font-size: var(--text-sm);
+  }
+
+  .saved-report__description {
+    overflow-wrap: anywhere;
+  }
+
+  .saved-report .button {
+    justify-self: start;
+    margin-block-start: var(--space-2);
+  }
+
+  .report-confirmation {
+    margin-block-start: var(--space-6);
+    padding: var(--space-8);
+    border: 1px solid var(--color-border);
+    border-left: 6px solid var(--color-success);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+  }
+
+  .report-confirmation h2 {
+    margin-block-end: var(--space-3);
+  }
+
+  .report-confirmation p + p {
+    margin-block-start: var(--space-2);
+  }
+
+  .confirmation-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-block-start: var(--space-6);
+  }
+
+  @media (min-width: 64em) {
+    .report-layout {
+      grid-template-columns: minmax(0, 1fr) 24rem;
+    }
+
+    .report-aside {
+      position: sticky;
+      inset-block-start: calc(var(--header-height) + var(--space-4));
+      max-height: calc(100vh - var(--header-height) - var(--space-8));
+      overflow-y: auto;
+    }
+  }
+}

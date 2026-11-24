@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    { "id": "afval", "label": "Afval en grofvuil", "order": 1 },
+    { "id": "straatmeubilair", "label": "Straatmeubilair en verlichting", "order": 2 },
+    { "id": "groen", "label": "Groen en bomen", "order": 3 },
+    { "id": "verkeer", "label": "Verkeer en parkeren", "order": 4 },
+    { "id": "water", "label": "Water en riool", "order": 5 },
+    { "id": "overig", "label": "Iets anders", "order": 6 }
+  ]
+}
