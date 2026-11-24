@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemeente Amsterdam demo — Snel regelen voor uw stad</title>
+  <meta name="description" content="Demo van een toegankelijke gemeentelijke website. Bekijk diensten, nieuws en doe een melding openbare ruimte. Dit is geen officiële website van de gemeente Amsterdam.">
+  <meta name="theme-color" content="#ec0000">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/layout.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/pages/home.css">
+</head>
+<body data-page="home">
+<!-- header:start --><a class="skip-link" href="#main-content">Direct naar de inhoud</a>
+<div class="demo-bar">
+  <div class="container">
+    <p><strong>Demo</strong> — deze site is een schoolproject en geen officiële website van de gemeente Amsterdam.</p>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="./index.html" aria-label="Gemeente Amsterdam demo — naar de homepage">
+      <img class="brand__mark" src="./assets/img/mark.svg" alt="" width="44" height="44">
+      <span class="brand__text">
+        <span class="brand__gemeente">Gemeente</span>
+        <span class="brand__amsterdam">Amsterdam</span>
+      </span>
+      <span class="brand__badge">Demo</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-menu"></use></svg>
+      <span>Menu</span>
+    </button>
+    <dialog class="site-nav" id="site-nav" aria-labelledby="site-nav-title" open>
+      <div class="site-nav__header">
+        <h2 class="visually-hidden" id="site-nav-title">Hoofdmenu</h2>
+        <button class="site-nav__close" type="button" data-menu-close>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-close"></use></svg>
+          <span>Sluiten</span>
+        </button>
+      </div>
+      <nav aria-label="Hoofdnavigatie">
+        <ul class="site-nav__list">
+          <li><a href="./index.html" data-nav="home">Home</a></li>
+          <li><a href="./regelen.html" data-nav="services">Regelen</a></li>
+          <li><a href="./nieuws.html" data-nav="news">Nieuws</a></li>
+          <li><a href="./melding.html" data-nav="report">Melding openbare ruimte</a></li>
+          <li><a href="./toegankelijkheid.html" data-nav="accessibility">Toegankelijkheid</a></li>
+        </ul>
+      </nav>
+      <p class="site-nav__note">Demo — geen officiële website van de gemeente Amsterdam.</p>
+    </dialog>
+    <form class="site-search" role="search" action="./regelen.html" method="get">
+      <label class="visually-hidden" for="global-search">Zoek in diensten</label>
+      <input class="site-search__input" id="global-search" type="search" name="zoek" placeholder="Zoek een dienst" autocomplete="off">
+      <button class="site-search__button" type="submit" aria-label="Zoeken">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-search"></use></svg>
+      </button>
+    </form>
+  </div>
+</header>
+<svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="icon-passport" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8 17h8"/></symbol>
+    <symbol id="icon-car" viewBox="0 0 24 24"><path d="M6 17l1.5-6h9L18 17"/><rect x="4" y="14" width="16" height="4" rx="2"/><circle cx="8" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/></symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13M10 11v5M14 11v5"/></symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+    <symbol id="icon-document" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+    <symbol id="icon-tree" viewBox="0 0 24 24"><path d="M12 3l6 8h-4l5 6H5l5-6H6z"/><path d="M12 17v4"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+    <symbol id="icon-care" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 4.6-7 9-7 9z"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+    <symbol id="icon-alert" viewBox="0 0 24 24"><path d="M12 3l9 17H3z"/><path d="M12 9v5M12 17h.01"/></symbol>
+  </defs>
+</svg>
+<!-- header:end -->
+<main id="main-content" tabindex="-1">
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <p class="eyebrow">Gemeente Amsterdam · demo</p>
+        <h1>Snel regelen voor uw stad</h1>
+        <p class="hero__lead">Van een paspoort aanvragen tot grofvuil laten ophalen. Deze demo laat zien hoe een toegankelijke gemeentelijke website werkt.</p>
+        <div class="hero__actions">
+          <a class="button" href="./regelen.html">
+            Bekijk alle diensten
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg>
+          </a>
+          <a class="button button--secondary" href="./melding.html">Melding openbare ruimte</a>
+        </div>
+        <ul class="hero__points">
+          <li>Duidelijk per dienst</li>
+          <li>Werkt met toetsenbord</li>
+          <li>Geen echte aanvragen</li>
+        </ul>
+      </div>
+      <div class="hero__visual">
+        <svg class="hero__art" viewBox="0 0 420 420" aria-hidden="true" focusable="false">
+          <rect width="420" height="420" rx="28" fill="#ec0000"/>
+          <g fill="#ffffff">
+            <path d="M62 270V172l36-28 36 28v98z"/>
+            <path d="M150 270V150l34-26 34 26v120z"/>
+            <path d="M234 270V182l42-32 42 32v88z"/>
+          </g>
+          <g fill="#ec0000">
+            <rect x="84" y="192" width="16" height="24" rx="2"/>
+            <rect x="112" y="192" width="16" height="24" rx="2"/>
+            <rect x="172" y="172" width="16" height="26" rx="2"/>
+            <rect x="200" y="172" width="16" height="26" rx="2"/>
+            <rect x="258" y="200" width="18" height="28" rx="2"/>
+            <rect x="288" y="200" width="18" height="28" rx="2"/>
+          </g>
+          <path d="M42 294h336" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+          <path d="M42 326h336" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+          <path transform="translate(186 60)" fill="#ffffff" d="M0 4L4 0l8 8 8-8 4 4-8 8 8 8-4 4-8-8-8 8-4-4 8-8z"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="featured-title">
+    <div class="container">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Veelgevraagd</p>
+          <h2 id="featured-title">Direct regelen</h2>
+        </div>
+        <a class="section__link" href="./regelen.html">
+          Alle diensten
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg>
+        </a>
+      </div>
+      <div id="featured-services" class="card-grid card-grid--4" aria-busy="true">
+        <p class="status" role="status">Diensten laden…</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="report-cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <p class="eyebrow eyebrow--light">Melding</p>
+          <h2 id="report-cta-title">Ziet u iets dat aandacht nodig heeft?</h2>
+          <p>Meld een kapotte straatlantaarn, afval op straat of een beschadigde stoep. In deze demo blijft uw melding op dit apparaat.</p>
+        </div>
+        <a class="button button--light" href="./melding.html">Doe een melding</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="a11y-title">
+    <div class="container">
+      <div class="split-panel">
+        <div>
+          <p class="eyebrow">Toegankelijkheid</p>
+          <h2 id="a11y-title">Voor iedereen te gebruiken</h2>
+          <p>Deze demo is gebouwd met semantische HTML, zichtbare focus, grote klikdoelen en ondersteuning voor reduced motion. Lees wat wel en niet werkt.</p>
+        </div>
+        <a class="button button--secondary" href="./toegankelijkheid.html">Lees de toegankelijkheidsverklaring</a>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- footer:start --><footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <p class="site-footer__title">Gemeente Amsterdam <span>Demo</span></p>
+      <p>Deze website is een schoolproject. Hij is niet verbonden aan de gemeente Amsterdam en verwerkt geen echte aanvragen of meldingen.</p>
+    </div>
+    <nav aria-label="Footer — regelen">
+      <h2 class="site-footer__heading">Regelen</h2>
+      <ul>
+        <li><a href="./regelen.html">Alle diensten</a></li>
+        <li><a href="./nieuws.html">Nieuws en werkzaamheden</a></li>
+        <li><a href="./melding.html">Melding openbare ruimte</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Footer — over deze site">
+      <h2 class="site-footer__heading">Over deze site</h2>
+      <ul>
+        <li><a href="./toegankelijkheid.html">Toegankelijkheid</a></li>
+        <li><a href="./privacy.html">Privacy</a></li>
+        <li><a href="./index.html">Home</a></li>
+      </ul>
+      <p class="site-footer__note">Deze demo heeft geen officieel contactkanaal.</p>
+    </nav>
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span data-year>2026</span> Demo-project M10 · niet verbonden aan de gemeente Amsterdam.</p>
+  </div>
+</footer>
+<!-- footer:end -->
+<script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>
