@@ -90,7 +90,7 @@ assets/js/
 data/                JSON content
 scripts/             sync, validate, contrast, HTML checks
 tests/unit/          node:test suites
-docs/                architecture, content model, accessibility, Scrum, plans
+docs/                architecture, content model, accessibility, Scrum, plans, Sprint 0
 ```
 
 See `docs/architecture.md` for the module graph and data flow.
@@ -121,4 +121,5 @@ When that approval exists:
 - `docs/content-model.md` — JSON shapes, body blocks, slugs, dates, validation.
 - `docs/accessibility.md` — contrast table, keyboard map, test log, limitations.
 - `docs/scrum.md` — sprint goal, scope, review, retrospective.
+- `docs/sprint-0/README.md` — debrief, target groups, sitemap, wireframes, ERD, deepening plan, framework choice, AI accountability, learning goals, and the Go/No-Go.
 - `docs/superpowers/specs/` and `docs/superpowers/plans/` — approved design and implementation plan.

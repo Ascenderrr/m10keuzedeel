@@ -103,4 +103,4 @@ This is recorded as extra scope, not as a silent change to the Sprint 1 commitme
 
 ## Next sprint (provisional)
 
-After explicit approval: Laravel + SQLite backend and CMS for services, news, report types, and projects; authentication for the CMS; server-side validation; migration of the JSON content; API or Blade integration with the existing frontend. The frontend stays deployable on its own until that integration is proven.
+The Sprint 0 package in `docs/sprint-0/` records the Go/No-Go: go for the frontend interim delivery, conditional go for the backend. After explicit approval: Laravel + SQLite backend and CMS for services, news, report types, and projects; authentication for the CMS; server-side validation; migration of the JSON content; API or Blade integration with the existing frontend. The frontend stays deployable on its own until that integration is proven.
