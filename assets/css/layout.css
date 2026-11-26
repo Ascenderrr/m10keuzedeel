@@ -150,10 +150,6 @@
     color: var(--color-text);
   }
 
-  .site-nav:not([open]) {
-    display: none;
-  }
-
   .site-nav:modal {
     position: fixed;
     inset: 0 0 0 auto;
@@ -224,6 +220,10 @@
   }
 
   @media (max-width: 63.999em) {
+    html[data-js] .site-nav:not([open]) {
+      display: none;
+    }
+
     html[data-js] .menu-button {
       display: inline-flex;
     }
